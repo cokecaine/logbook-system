@@ -36,14 +36,16 @@ export default function RootLayout({
               <span>Form Transaksi</span>
             </Link>
 
-            <Link href="#" className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-slate-800 transition-colors text-gray-500 cursor-not-allowed">
+            {/* SEKARANG SUDAH AKTIF: Mengarah ke /semester dan warna abu-abunya dihapus */}
+            <Link href="/semester" className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-slate-800 transition-colors">
               <Calendar size={20} />
-              <span>Kelola Semester (Soon)</span>
+              <span>Kelola Semester</span>
             </Link>
 
-            <Link href="#" className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-slate-800 transition-colors text-gray-500 cursor-not-allowed">
+            {/* SEKARANG SUDAH AKTIF: Mengarah ke /buku dan warna abu-abunya dihapus */}
+            <Link href="/buku" className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-slate-800 transition-colors">
               <BookOpen size={20} />
-              <span>Kelola Buku (Soon)</span>
+              <span>Kelola Buku</span>
             </Link>
           </nav>
 
@@ -53,7 +55,6 @@ export default function RootLayout({
         </aside>
 
         {/* KONTEN HALAMAN (Kanan) */}
-        {/* Kita kasih margin-left 64 (w-64) biar kontennya gak ketutupan sidebar */}
         <div className="flex-grow ml-64 p-10">
           {children}
         </div>
